@@ -1,0 +1,7 @@
+{
+  "name": "Foundation",
+  "baseUrl": "/foundation",
+  "label": "Foundation",
+  "order": 2,
+  "autoInclude": true
+}

@@ -5,7 +5,7 @@ import type * as Preset from '@kumodocs/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'My Site',
+  title: 'Docs',
   tagline: 'Dinosaurs are cool',
   favicon: 'brand/favicon/favicon.ico',
 
@@ -35,7 +35,6 @@ const config: Config = {
       'classic',
       {
         docs: {
-          sidebarPath: './sidebars.ts',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
@@ -67,23 +66,14 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/kumodocs-social-card.jpg',
     navbar: {
-      title: 'My Site',
+      title: 'Docs',
       logo: {
         alt: 'Kumodocs',
         src: 'brand/logo/full-color.svg',
         srcDark: 'brand/logo/full-color-white.svg',
       },
       items: [
-        {
-          type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
-          position: 'left',
-          label: 'Tutorial',
-        },
-        {href: 'https://blog.kumose.cc',
-          label: 'Blog',
-          position: 'left'
-        },
+        {to: '/blog', label: 'Blog', position: 'right'},
         {
           href: 'https://github.com/kumo-docs/kumodocs',
           label: 'GitHub',
@@ -98,8 +88,8 @@ const config: Config = {
           title: 'Docs',
           items: [
             {
-              label: 'Tutorial',
-              to: '/docs/intro',
+              label: 'Summary',
+              to: '/summary/',
             },
           ],
         },

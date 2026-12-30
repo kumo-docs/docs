@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@kumodocs/core':
-        specifier: 0.6.8
-        version: 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+        specifier: 0.7.2
+        version: 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
       '@kumodocs/plugin-content-docs':
-        specifier: 0.6.8
-        version: 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+        specifier: 0.7.2
+        version: 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
       '@kumodocs/preset-classic':
-        specifier: 0.6.8
-        version: 0.6.8(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+        specifier: 0.7.2
+        version: 0.7.2(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
       '@mdx-js/react':
         specifier: ^3.1.1
         version: 3.1.1(@types/react@19.3.4)(react@19.3.1)
@@ -34,14 +34,14 @@ importers:
         version: 19.3.1(react@19.3.1)
     devDependencies:
       '@kumodocs/module-type-aliases':
-        specifier: 0.6.8
-        version: 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+        specifier: 0.7.2
+        version: 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@kumodocs/tsconfig':
-        specifier: 0.6.8
-        version: 0.6.8(typescript@7.1.2)
+        specifier: 0.7.2
+        version: 0.7.2(typescript@7.1.2)
       '@kumodocs/types':
-        specifier: 0.6.8
-        version: 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+        specifier: 0.7.2
+        version: 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/node':
         specifier: ^26.6.1
         version: 26.6.12
@@ -58,8 +58,8 @@ packages:
     resolution: {integrity: sha512-hDPZfjU1x6jOf3hJ8f02sP+oRRS64lp6gMgODzJrchYiFwIRQBiu0HoRZ28b5RAnWJBl70SfRIHHu7CYY4/DBA==}
     engines: {node: '>=11'}
 
-  '@ai-sdk/gateway@3.0.259':
-    resolution: {integrity: sha512-5ZRruUcZJ2g1Dc6S1+KwsdDb7w1amkLFHvTltM3S/fs18UPNRSNUb2TTdqrVK+nUh2hhEKdAtN27jrme7ds7ZQ==}
+  '@ai-sdk/gateway@3.0.260':
+    resolution: {integrity: sha512-F8KdqIZ6zWkaHt15GyV4MT0gVyzW84HyNSBD7EoOS6UnmzJj+0536mBq0sh8cXFg17gYfU7lVmkaQqn4fobNcw==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -74,8 +74,8 @@ packages:
     resolution: {integrity: sha512-5lWq7zSfRaU5ylDESn3sDQjgGl2AI1vjZKO/6JY3aFW70ct4zcP1kN+ZUYOuTXr28fVsYbyu2YFhddLdIgQFZQ==}
     engines: {node: '>=18'}
 
-  '@ai-sdk/react@3.0.357':
-    resolution: {integrity: sha512-bKYiLTg+0xoT2sxsVscgZ5or+PeqasFvMgMXqPHDuq5F0zaen7AwLr28+w1jujnZP+LJn6ErOoK0oL8zi9l3cA==}
+  '@ai-sdk/react@3.0.358':
+    resolution: {integrity: sha512-ls39/l2y3e9tC7favlrJMSKjL0ifu4lN8rmcLCo/K9FlW76l/gnhf790XZm9Qkg9m7klR8uIPqrV5fpkm3ne+g==}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^18 || ~19.0.1 || ~19.1.2 || ^19.2.1
@@ -865,12 +865,12 @@ packages:
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
 
-  '@kumodocs/babel@0.6.8':
-    resolution: {integrity: sha512-DhbTNBdOVDUcQD2XNiYObgFUpDzSSN4hXeIcsMdo6o5Oed1n2hymPv9UWxOo+dbGe23yUq5MxuLSDjn5s96vnQ==}
+  '@kumodocs/babel@0.7.2':
+    resolution: {integrity: sha512-Yu2W9F7/q7jpXqXgr9kGYTMyUvLGNMYC6J7FGxSdn1p3J4ghCj6UFr6s1DWfjYl36z0weNf7nCI9/gXGk7WE+Q==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/bundler@0.6.8':
-    resolution: {integrity: sha512-HWuTc3daNKmLBph/Kocgl0waqr8SUsf+uBbUVS7tmw+KHMGeUt6inu4G1Gb4iz9u6J2+r1bjq/YOoh/10GYxcQ==}
+  '@kumodocs/bundler@0.7.2':
+    resolution: {integrity: sha512-dKyl13rN4+ESogP3zoEznG7e4Yzzymkqk6+6ryRv7ymwyirVJHz+5yxmn45weSojYoNBJBd9zLADz7CrNxZAyg==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       '@swc/core': ^1.16.2
@@ -878,8 +878,8 @@ packages:
       '@swc/core':
         optional: true
 
-  '@kumodocs/core@0.6.8':
-    resolution: {integrity: sha512-vite3PkTR3VuQu6eQJxXqxs55mBJTW8vtzFYY8xd9w/ayHpdIo87/6hTAS8Z3N4gZVfkDnr2Apm+YB9pR9vKow==}
+  '@kumodocs/core@0.7.2':
+    resolution: {integrity: sha512-bdCieIoyHbt6oQ/es7QanQCThiqnWDuWjoRQN/A0ZBdyQW/+jrLlVnvF783i86KqQKjLDD3nJZoOoItdnh1BEw==}
     engines: {bun: '>=1.4.3', node: '>=26.15.1'}
     hasBin: true
     peerDependencies:
@@ -891,148 +891,148 @@ packages:
       webpack-dev-server:
         optional: true
 
-  '@kumodocs/fs@0.6.8':
-    resolution: {integrity: sha512-ierVDjKX/jt+NLpFjek+ulgs1gCKtGXmsNQoTd37sjLiKn+Ujx+O74IP3LyzkTICdBU3QodDtJYj7ilRQUdItQ==}
+  '@kumodocs/fs@0.7.2':
+    resolution: {integrity: sha512-BxjuVnHbZzX4kbzXXCH3m4MRFuIRTIQSFTQ0HnQ1Ju07wiSkDjr6oKxv4l+p+mElJivxAofY/DHLMujDv8h1Mw==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/glob@0.6.8':
-    resolution: {integrity: sha512-A2y6RqWPf5tf9flctud0osZTwqi4FWHVbkdzB2YoSu0e519tyuzYxtg03Hgwu/73bqPnAf37NvNk89bNdt9E2A==}
+  '@kumodocs/glob@0.7.2':
+    resolution: {integrity: sha512-TDN7xjnDM5vjhMP9GZ3oyJ5bX1XfGqVsvYlUnmgui1Hp5jJgzHJO9TF96ApjVPTk6B4D9HBJvBjXK7B4Sm5ewA==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/infima@0.6.8':
-    resolution: {integrity: sha512-a6/fRe1sRxVu9LYFR6aGGUyhv5eUL6EzoXtkknlz7yD7AEH8HfGELoCl+Ic9aCmXcpZPIhDGENpn70zXKJOaDw==}
+  '@kumodocs/infima@0.7.2':
+    resolution: {integrity: sha512-4dZNeUjtkMaKrApfLUSZIm89RQUaZl+KSTexPwPPDsrFrG9m2qmqxw8eabn9pcZKMQJjv2TFa1qFApvYfZsI1Q==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/logger@0.6.8':
-    resolution: {integrity: sha512-a2KAkIyUEs//g6GmvXWE/CxIn8I3qPFIaQ0xpg9Twk/paPToo/7Ed1xIZXnOIrdTycSP4x+eGXg43Gc5MgK7ew==}
+  '@kumodocs/logger@0.7.2':
+    resolution: {integrity: sha512-fMKbbDMo4NF/h03q2r1JxPN8kup3g5bYLG7ijMGIavM3bx8reCFZXjy9sFunC8lUnWnQQAn2ZNQOhPb6Dcuwkg==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/mdx-loader@0.6.8':
-    resolution: {integrity: sha512-P9q994owTcfZtYJSleVoZ1KPiyK2WFaSW837bjjaVFdvIupRwGmOGrgfEdZTzO6QsjAekb27BECDOvV6qn5IAw==}
-    engines: {node: '>=26.15.1'}
-    peerDependencies:
-      react: ^19.3.1
-      react-dom: ^19.3.1
-
-  '@kumodocs/module-type-aliases@0.6.8':
-    resolution: {integrity: sha512-b16NfKNcRuclhCeq6l+ofVCkUEp26Gms8/144p+DcEWxpQNj24j3twXT5T6ssdaiNtCNUTBv9V6T3AFg2ONJXg==}
-    peerDependencies:
-      react: ^19.3.1
-      react-dom: ^19.3.1
-
-  '@kumodocs/plugin-content-blog@0.6.8':
-    resolution: {integrity: sha512-OukP7YKmZvvExfo3b08liIpsI03HrLHw5arCv2HJ4dqwts8J5EKc6kVTZ1NOJxMXIzcgdbbzqIH4m8/lT3L92A==}
+  '@kumodocs/mdx-loader@0.7.2':
+    resolution: {integrity: sha512-xZvrDKdqssPyTmqDC2slqzYNhm+sQluUhK1XuUY0tmWHnhRpBfe6BjqypwdpjpmBv8J5hTsDjBmonKGpFK1t5w==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-content-docs@0.6.8':
-    resolution: {integrity: sha512-p6r2AI9FCu9O1e1ztwH1wrxpr0WTHxuORSKUTRtj1OjJwGgqGcK1kNy2SieiKs1m+5Dgozg12ViWp/g3C8tg6Q==}
+  '@kumodocs/module-type-aliases@0.7.2':
+    resolution: {integrity: sha512-LgVzdewZpDfHuJV8MRbBoxMFn2lP+wIhxEvvXXtIgSmN8Ln9CusG/T7PXwroelXt2ljtn/cDpzvlUCM7n8WOuA==}
+    peerDependencies:
+      react: ^19.3.1
+      react-dom: ^19.3.1
+
+  '@kumodocs/plugin-content-blog@0.7.2':
+    resolution: {integrity: sha512-fpvMLJjbDRsruXwx6IDJCU7y6Xv3yiqY+54E4fk2KVmPc1dB0PLut5cFd6gi+Jm/vzUM726/PcBuYAa/dqcc0g==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-content-pages@0.6.8':
-    resolution: {integrity: sha512-XtRrlO/EIx8UDVTC+FjniE+OAcKnqeanu5FTB4gFfjzpmD9SXeER5BnFAFE91MT0vzIjJT5eZtNNcaYmaNhsWA==}
+  '@kumodocs/plugin-content-docs@0.7.2':
+    resolution: {integrity: sha512-o3Od8N/HMmyPYIJeVEkeJun+VhYZ0qxu4m2/6JX1TQ1yTG9ZCUJ0bs4rc6+ujMHyDv7xk9LQx+FdCpo5p5jGKg==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-css-cascade-layers@0.6.8':
-    resolution: {integrity: sha512-TmkP4REAlH/yFspfjfd7SxAn9308blXYauixzz61CPkgk+HkgUIvpnT6xsYBF8JHgZBZOu0bOkcsaLkR0wduKQ==}
-    engines: {node: '>=26.15.1'}
-
-  '@kumodocs/plugin-debug@0.6.8':
-    resolution: {integrity: sha512-BwuYVjLVkfY4VVToZZ4O+IuUhmYp/rw9SAuJeQAa071s3XbzxDnvUdVzq/j1HqJiW8hQB35xhtOUBKz4calr9w==}
+  '@kumodocs/plugin-content-pages@0.7.2':
+    resolution: {integrity: sha512-IS7A5EiVBKDsTtE4z+xIHomlJMl7ETSpQ3W2gy64eMsQYBN6wVwa9fZGZxjpnqH3Y+HJ+q6W4fx7swJWORxD2g==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-google-gtag@0.6.8':
-    resolution: {integrity: sha512-oIyVQ33POuiO6H8xTseZeOii4NCmi+ErbUjQrWwoMDhc+tAIXcr2EAx0L3vsktUQfZkCAqXg3Dl3wANmA8YlQg==}
+  '@kumodocs/plugin-css-cascade-layers@0.7.2':
+    resolution: {integrity: sha512-mDMPHgcBpCfd+VE1JSm02Yt5/+AFcJt1WjoDQqBbZNWHVSC8bcQpVNwDd1k5i6VaEymgAMMY29vRsuuzRTW32Q==}
+    engines: {node: '>=26.15.1'}
+
+  '@kumodocs/plugin-debug@0.7.2':
+    resolution: {integrity: sha512-BtnRX8uHjLHX1cNEIkDZ/uWAJNAwabLjTJHtHx4GfYDqm2tyNVVTyHK0pWNTde6qWHW2EaSmWfE0AVvz95zvuQ==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-google-tag-manager@0.6.8':
-    resolution: {integrity: sha512-TeDZPXGLWOzFrQbLlKrT2YwKkJxijmxVy4CrszruvTU+ug9zLXVhp1PCbQ+dhW0B7+gIPUPPbypAPobBNcd55A==}
+  '@kumodocs/plugin-google-gtag@0.7.2':
+    resolution: {integrity: sha512-Y0jt/YqiIqz6hm/rCAqgFTWrdHoTfEkaqRtIM+dH/u//f09XJTJqkR/5M9VPOQUqYt7+XUXinqwR+kUHLE0r5Q==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-sitemap@0.6.8':
-    resolution: {integrity: sha512-HKI+ZG5+8iaZTl0cyurX+yd4SWFWF1Nu6FFI+qlGOXbGqKHa71s4pwhaH6QkURoAJPz7EwhC3kcPwk+6v/GvMw==}
+  '@kumodocs/plugin-google-tag-manager@0.7.2':
+    resolution: {integrity: sha512-9B8+CjMxe4WznxZqLDvVT/ujySZjcGjvThdw5FYWyPAkBocY38OXF5lrJdw7mGkHtbem3sS9VcI2dsRZ+jdOFA==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/plugin-svgr@0.6.8':
-    resolution: {integrity: sha512-MHN+lD9MSHgF3puvgQVHsg4GTScfBZPkPM0eMH+QgBJiNrhtr9iDwCzvpmNBOtZlBGNfI5LmGfumCRyxW5xPiA==}
+  '@kumodocs/plugin-sitemap@0.7.2':
+    resolution: {integrity: sha512-I/uypIg0w9PmCACScBoJ8Y43WFT+BzwOtrlaib0fudzxVTs6NrmCRmE29feR+uYVjUsTzy9Yhe35xF6wtFsZww==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/preset-classic@0.6.8':
-    resolution: {integrity: sha512-Qytcwi08UbXUTPTASVfddSIW3Ei0L/OpGVjm3AfDLyZirweJrOEZiD2/IbMWNTG3/903MagvAyR9cbpHQkbzZQ==}
+  '@kumodocs/plugin-svgr@0.7.2':
+    resolution: {integrity: sha512-t27tMs2/vt38zYJYQp+SSSpxoviy/yyNhFeFSb969zAZkLovBu4ywMKipc0fB97/RdQtiDL1Dmae7Eyc/k3cyw==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/theme-classic@0.6.8':
-    resolution: {integrity: sha512-S/6yiEyuZWGVFRi/3TDNlK29OKQufwprhbi1MSS4EYBNO+6xIX53fpnWF/dx2Sh03dz5kUpwC0qzx+K9ytHfOA==}
+  '@kumodocs/preset-classic@0.7.2':
+    resolution: {integrity: sha512-+sltFIFrVuBMRduiCk8mQikMK9SKKDbeFJW1drdKprfyfTF+Pxx7ub+phZr1b3FGfj3TfnlNEW3ES8Ejznw+Eg==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/theme-common@0.6.8':
-    resolution: {integrity: sha512-MDY5/TRJobT3YI7LiMLzLmj8kxIZ7b+B+eOnROQvl+OtqG2906xJDK0bG5hw2UOjAqVSFf1mEEUCMW5jJZX0sQ==}
+  '@kumodocs/theme-classic@0.7.2':
+    resolution: {integrity: sha512-IAzi95TRBOiNaYPIVuebQ0A/U6yfTtbVDKKX+4eQu2XrQUmTLhHOYPprC0WkXgVkczw/lZmrfFJnhsOHcA83rw==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/theme-search-algolia@0.6.8':
-    resolution: {integrity: sha512-zYOA/iM5wzJ++sMqmAOHH0be5TWF7MTzhsYDkzRageXrsZ+/GnW91L8cQFzdpg9MnoF90TNk7+Sy6ijNuNzITw==}
+  '@kumodocs/theme-common@0.7.2':
+    resolution: {integrity: sha512-4rm+gcE1xhK34gRsLRaK8UHLtiXPd/Sc6dXKd32cr0FigUkK8wBvC75CX5h9nBssnMXPFR1FSVU8+UYexyiS1g==}
     engines: {node: '>=26.15.1'}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/theme-translations@0.6.8':
-    resolution: {integrity: sha512-LbDLhYHAAk933pdqiQV/g28sqLWv++ulGwrVmBZJg9uJVHHYYjKqVBrPluWTIm4G9gguTuR1YNoZ37GHyyKb7w==}
+  '@kumodocs/theme-search-algolia@0.7.2':
+    resolution: {integrity: sha512-dm7AQ5gb93IgbqqYCK/66LhNPDN54f1e3acAGXTuRvnqdgzRAG4rJeiKWLiBf5fyMtAWrKVmO5s5ToN9hDFO6Q==}
+    engines: {node: '>=26.15.1'}
+    peerDependencies:
+      react: ^19.3.1
+      react-dom: ^19.3.1
+
+  '@kumodocs/theme-translations@0.7.2':
+    resolution: {integrity: sha512-TcmxsoCitWwUdKdsmH/mMp3sKZK/EPCUGs4Rf7LVWzrasXFg9+bwHc5gi2pH0+epoNvKQpWcKhVGMa68GDIEhg==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/tsconfig@0.6.8':
-    resolution: {integrity: sha512-74ZEX0HNQowJQFydi/GmWKFzLRuqzxHA7teHtOE0D10nRCDX4c/zE2ctaLj1qIAhgd+y2XTg2q++5AY5+2yTZw==}
+  '@kumodocs/tsconfig@0.7.2':
+    resolution: {integrity: sha512-X+4B/4121OiXox/VN5ctYgKiTIrxruSa3LVYc8WNnBWGqEKKcdEYr1S8xu64EjD6kz5UxOkyueC//Jz3hJcIaA==}
     peerDependencies:
       typescript: '>=6.0'
 
-  '@kumodocs/types@0.6.8':
-    resolution: {integrity: sha512-wa0OGVntQrg3UsNrG+B1sBnXdJ9x9TLNN60EIWej3k2veLxOh8BWhBsZYs8ewXVxfP5Ed0SiVTtXKdrmTVvXiA==}
+  '@kumodocs/types@0.7.2':
+    resolution: {integrity: sha512-HIdrMu1lVTkhjjyeKFDSp7jE6BNQxQKJXjSFWxR5qav89l3csEOHUFryb92MrAhziYAXHmIOtKLlgTdSc2nnmA==}
     peerDependencies:
       react: ^19.3.1
       react-dom: ^19.3.1
 
-  '@kumodocs/utils-common@0.6.8':
-    resolution: {integrity: sha512-sGyYEDHkEEeYK10mng0vPUfKhg4eoE1a5h7RW+38noVEY5qbrE64D7ksCCpaIRaB8+dRXRUjBSaFsBevb9GFDA==}
+  '@kumodocs/utils-common@0.7.2':
+    resolution: {integrity: sha512-HvJW/v5lqB645Gd158NSbkOlvfkHWLELjfgFyv8u8V4PugY0Od75Seab4uNsN1+KKyzjwSz4ixJbQzdMhEFyAg==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/utils-validation@0.6.8':
-    resolution: {integrity: sha512-ZJes4juPUJ+B6yxQYp0xoPjmjBcaymC8/KYYFoauIxMDQaQcHgocDdGlaCEZPv9FdSN3CTOvFtz2fQGIL8jXbA==}
+  '@kumodocs/utils-validation@0.7.2':
+    resolution: {integrity: sha512-hNWSYklva9+LKwq0jH8Fskd9XC0mMqSe/2UkO4YC2ILtw80Y5kvuLL6WlcXgGfFovzatr99fa1W8OW7/N093tA==}
     engines: {node: '>=26.15.1'}
 
-  '@kumodocs/utils@0.6.8':
-    resolution: {integrity: sha512-nT/CzPER5M9i97exPumE7zFgdr+cgHNvDB+UIvXb2C3KZdFZt9FlgWW4OT2ugIuRVEj+MS0kghMkEMF+J21JZg==}
+  '@kumodocs/utils@0.7.2':
+    resolution: {integrity: sha512-4YdotCvCVMWa6HHb/YNANmZ6BRhuReN4La5meTe8+2MPsN5hlRSY+EIUOUwWFyJBD5ql2sPqylpUKfw586hbuQ==}
     engines: {node: '>=26.15.1'}
 
   '@mdx-js/mdx@3.1.1':
@@ -1605,8 +1605,8 @@ packages:
     resolution: {integrity: sha512-XNAb/a6TCqou+TufU8/u11HCu9x1gYvOoxLwtlXgIqmkrYQADVv6ljyW2zwiPhHz9R1gItAWpuDrdJMmrOBFEA==}
     engines: {node: '>= 16.0.0'}
 
-  ai@6.0.354:
-    resolution: {integrity: sha512-Hueo8qoemilXGAKYLFkU8mKb6Hmf2hsKmhxbCrNQq1Hj9c0mK5/wzcFvlgFlBxD5zXDjjMdhcl6k6bNHmmv/6g==}
+  ai@6.0.355:
+    resolution: {integrity: sha512-NQ0QdNUd/FZWWhzgZq50CxGcQ4jW1WBoJh4ESE732KwSvic/VoBTP1CwESEAgUxRwqQESJPOiEqSVJ5HxtxeTg==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -2238,8 +2238,8 @@ packages:
     resolution: {integrity: sha512-Ba8qCsNXxvfnGJyExbqwstn5IFwq8XC2HkzWmJasttDy0B+wDPhZ6CfwcSpSUcgjChic8VBPQG0yumFhofT0rQ==}
     hasBin: true
 
-  js-yaml@5.6.1:
-    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
+  js-yaml@5.6.2:
+    resolution: {integrity: sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==}
     hasBin: true
 
   jsesc@3.1.0:
@@ -3232,8 +3232,8 @@ packages:
     resolution: {integrity: sha512-OjcooOB+EABwfODAWGMN+SU8RLET9q1maeasrRq1gHprkMwRV0N6xwEOrZsHyZPuNFBaY6StBn9TZUIOgXPHig==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.114.4:
-    resolution: {integrity: sha512-GxrIRtYblZdYnP29h0N/WMG10+2E4vqrsEJV60VPKFitXF4xfUlFF4I9KZviOe1YzNHrIME4Q2N8tIfcCAWw4g==}
+  webpack@5.114.5:
+    resolution: {integrity: sha512-F9lDJQ86MTByGPG4GBbv1h+beOVnSJ3JNNc34RJ8qviAzV9XHAqOa8UlsFIeZ/k6Og3cGDpmAa2YbHfCKUQe+w==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -3270,10 +3270,10 @@ snapshots:
 
   '@11ty/gray-matter@3.1.1':
     dependencies:
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
       section-matter: 1.0.0
 
-  '@ai-sdk/gateway@3.0.259(zod@4.6.7)':
+  '@ai-sdk/gateway@3.0.260(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
@@ -3292,10 +3292,10 @@ snapshots:
     dependencies:
       json-schema: 0.4.0
 
-  '@ai-sdk/react@3.0.357(react@19.3.1)(zod@4.6.7)':
+  '@ai-sdk/react@3.0.358(react@19.3.1)(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
-      ai: 6.0.354(zod@4.6.7)
+      ai: 6.0.355(zod@4.6.7)
       react: 19.3.1
       swr: 2.5.1(react@19.3.1)
       throttleit: 2.1.0
@@ -4224,12 +4224,12 @@ snapshots:
 
   '@docsearch/react@5.3.0(@algolia/client-search@5.68.0)(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)':
     dependencies:
-      '@ai-sdk/react': 3.0.357(react@19.3.1)(zod@4.6.7)
+      '@ai-sdk/react': 3.0.358(react@19.3.1)(zod@4.6.7)
       '@algolia/autocomplete-core': 1.19.2(@algolia/client-search@5.68.0)(algoliasearch@5.68.0)(search-insights@2.17.3)
       '@base-ui/react': 1.10.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@docsearch/core': 5.3.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@docsearch/css': 5.3.0
-      ai: 6.0.354(zod@4.6.7)
+      ai: 6.0.355(zod@4.6.7)
       algoliasearch: 5.68.0
       marked: 16.4.2
       zod: 4.6.7
@@ -4321,7 +4321,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@kumodocs/babel@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/babel@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       '@babel/generator': 7.29.21
@@ -4331,10 +4331,10 @@ snapshots:
       '@babel/preset-typescript': 7.29.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/runtime': 7.29.20
       '@babel/traverse': 7.29.20(supports-color@8.1.1)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -4358,26 +4358,26 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/bundler@0.6.8(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/bundler@0.7.2(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
-      '@kumodocs/babel': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/babel': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@rspack/core': 2.3.7
       '@rspack/dev-server': 2.2.5(@rspack/core@2.3.7)
       '@swc/html': 1.16.32
-      babel-loader: 10.1.1(@babel/core@7.29.21(supports-color@8.1.1))(@rspack/core@2.3.7)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      babel-loader: 10.1.1(@babel/core@7.29.21(supports-color@8.1.1))(@rspack/core@2.3.7)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       browserslist: 4.30.0
-      css-loader: 7.1.5(@rspack/core@2.3.7)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      css-loader: 7.1.5(@rspack/core@2.3.7)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       lightningcss: 1.33.0
-      mini-css-extract-plugin: 2.10.2(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
-      minimizer-webpack-plugin: 5.16.3(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      mini-css-extract-plugin: 2.10.2(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      minimizer-webpack-plugin: 5.16.3(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       postcss: 8.5.35
-      postcss-loader: 8.2.2(@rspack/core@2.3.7)(postcss@8.5.35)(typescript@7.1.2)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      postcss-loader: 8.2.2(@rspack/core@2.3.7)(postcss@8.5.35)(typescript@7.1.2)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       semver: 7.8.6
       tslib: 2.9.1
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@module-federation/runtime-tools'
@@ -4400,17 +4400,17 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/core@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/core@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/babel': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/bundler': 0.6.8(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/glob': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/mdx-loader': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/babel': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/bundler': 0.7.2(csso@5.0.5)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/glob': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/mdx-loader': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.3.1)
       '@rspack/core': 2.3.7
       '@rspack/dev-server': 2.2.5(@rspack/core@2.3.7)
@@ -4429,7 +4429,7 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       react-helmet-async: '@slorber/react-helmet-async@1.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)'
       react-loadable: '@docusaurus/react-loadable@6.0.0(react@19.3.1)'
-      react-loadable-ssr-addon-v5-slorber: 1.0.3(@docusaurus/react-loadable@6.0.0(react@19.3.1))(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      react-loadable-ssr-addon-v5-slorber: 1.0.3(@docusaurus/react-loadable@6.0.0(react@19.3.1))(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       react-router: 5.3.4(react@19.3.1)
       react-router-config: 5.1.1(react-router@5.3.4(react@19.3.1))(react@19.3.1)
       react-router-dom: 5.3.4(react@19.3.1)
@@ -4438,7 +4438,7 @@ snapshots:
       tinyexec: 1.6.0
       tinypool: 2.2.0
       tslib: 2.9.1
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
       webpack-merge: 6.0.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -4464,9 +4464,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/fs@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/fs@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       p-queue: 10.0.0
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -4491,9 +4491,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/glob@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/glob@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       chokidar: 3.6.0
       picomatch: 4.0.7
       tinyglobby: 0.2.17
@@ -4520,11 +4520,11 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/infima@0.6.8': {}
+  '@kumodocs/infima@0.7.2': {}
 
-  '@kumodocs/logger@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/logger@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -4548,12 +4548,12 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/mdx-loader@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/mdx-loader@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@mdx-js/mdx': 3.1.1(supports-color@8.1.1)
       '@slorber/remark-comment': 1.0.0
       astring: 1.9.0
@@ -4575,7 +4575,7 @@ snapshots:
       unified: 11.0.5
       unist-util-visit: 5.2.0
       vfile: 6.0.3
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -4596,9 +4596,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/module-type-aliases@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/module-type-aliases@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/history': 4.7.11
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
@@ -4628,19 +4628,19 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/plugin-content-blog@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-content-blog@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/glob': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/mdx-loader': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/module-type-aliases': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/theme-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/glob': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/mdx-loader': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/module-type-aliases': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/theme-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       combine-promises: 1.2.0
       feed: 6.0.0
       lodash: 4.18.1
@@ -4652,7 +4652,7 @@ snapshots:
       tslib: 2.9.1
       unist-util-visit: 5.2.0
       utility-types: 3.11.0
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@mdx-js/react'
       - '@minify-html/node'
@@ -4679,29 +4679,29 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-content-docs@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-content-docs@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/glob': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/mdx-loader': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/module-type-aliases': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/theme-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/glob': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/mdx-loader': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/module-type-aliases': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/theme-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/react-router-config': 5.0.11
       combine-promises: 1.2.0
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
       lodash: 4.18.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       schema-dts: 2.1.0
       tslib: 2.9.1
       utility-types: 3.11.0
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@mdx-js/react'
       - '@minify-html/node'
@@ -4728,19 +4728,19 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-content-pages@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-content-pages@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/glob': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/mdx-loader': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/glob': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/mdx-loader': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@mdx-js/react'
       - '@minify-html/node'
@@ -4767,12 +4767,12 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-css-cascade-layers@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-css-cascade-layers@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@mdx-js/react'
@@ -4802,12 +4802,12 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-debug@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-debug@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/module-type-aliases': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/module-type-aliases': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-json-view-lite: 2.5.0(react@19.3.1)
@@ -4838,11 +4838,11 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-google-gtag@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-google-gtag@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
@@ -4872,11 +4872,11 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-google-tag-manager@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-google-tag-manager@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
@@ -4906,16 +4906,16 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-sitemap@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-sitemap@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/glob': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/glob': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       lodash: 4.18.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -4947,17 +4947,17 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/plugin-svgr@0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/plugin-svgr@0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@svgr/webpack': 8.1.0(supports-color@8.1.1)(typescript@7.1.2)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       tslib: 2.9.1
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@mdx-js/react'
       - '@minify-html/node'
@@ -4984,22 +4984,22 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/preset-classic@0.6.8(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/preset-classic@0.7.2(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-content-blog': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-content-docs': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-content-pages': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-css-cascade-layers': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-debug': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-google-gtag': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-google-tag-manager': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-sitemap': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-svgr': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/theme-classic': 0.6.8(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/theme-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/theme-search-algolia': 0.6.8(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-content-blog': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-content-docs': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-content-pages': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-css-cascade-layers': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-debug': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-google-gtag': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-google-tag-manager': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-sitemap': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-svgr': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/theme-classic': 0.7.2(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/theme-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/theme-search-algolia': 0.7.2(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
@@ -5033,21 +5033,21 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/theme-classic@0.6.8(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/theme-classic@0.7.2(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/infima': 0.6.8
-      '@kumodocs/mdx-loader': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/module-type-aliases': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/plugin-content-blog': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-content-docs': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/plugin-content-pages': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/theme-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/theme-translations': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/infima': 0.7.2
+      '@kumodocs/mdx-loader': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/module-type-aliases': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/plugin-content-blog': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-content-docs': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/plugin-content-pages': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/theme-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/theme-translations': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@mdx-js/react': 3.1.1(@types/react@19.3.4)(react@19.3.1)
       clsx: 2.1.1
       copy-text-to-clipboard: 3.2.2
@@ -5086,12 +5086,12 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/theme-common@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/theme-common@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/mdx-loader': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/module-type-aliases': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/mdx-loader': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/module-type-aliases': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       '@types/history': 4.7.11
       '@types/react': 19.3.4
       '@types/react-router-config': 5.0.11
@@ -5122,18 +5122,18 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/theme-search-algolia@0.6.8(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
+  '@kumodocs/theme-search-algolia@0.7.2(@algolia/client-search@5.68.0)(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)':
     dependencies:
       '@algolia/autocomplete-core': 1.19.15(@algolia/client-search@5.68.0)(algoliasearch@5.68.0)(search-insights@2.17.3)
       '@docsearch/react': 5.3.0(@algolia/client-search@5.68.0)(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(search-insights@2.17.3)
-      '@kumodocs/core': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/plugin-content-docs': 0.6.8(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/theme-classic': 0.6.8(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
-      '@kumodocs/theme-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/theme-translations': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-validation': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/core': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/plugin-content-docs': 0.7.2(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/theme-classic': 0.7.2(@swc/html@1.16.32)(@types/react@19.3.4)(csso@5.0.5)(lightningcss@1.33.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)(typescript@7.1.2)
+      '@kumodocs/theme-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/theme-translations': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-validation': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       algoliasearch: 5.68.0
       algoliasearch-helper: 3.31.0(algoliasearch@5.68.0)
       clsx: 2.1.1
@@ -5174,9 +5174,9 @@ snapshots:
       - webpack-cli
       - webpack-dev-server
 
-  '@kumodocs/theme-translations@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/theme-translations@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -5200,11 +5200,11 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/tsconfig@0.6.8(typescript@7.1.2)':
+  '@kumodocs/tsconfig@0.7.2(typescript@7.1.2)':
     dependencies:
       typescript: 7.1.2
 
-  '@kumodocs/types@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/types@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
       '@mdx-js/mdx': 3.1.1(supports-color@8.1.1)
       '@types/history': 4.7.11
@@ -5216,7 +5216,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       utility-types: 3.11.0
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
       webpack-merge: 6.0.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -5238,9 +5238,9 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/utils-common@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/utils-common@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       tslib: 2.9.1
     transitivePeerDependencies:
       - '@minify-html/node'
@@ -5264,14 +5264,14 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/utils-validation@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/utils-validation@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/utils-common': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/utils-common': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       joi: 18.3.2
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
       lodash: 4.18.1
       tslib: 2.9.1
     transitivePeerDependencies:
@@ -5296,21 +5296,21 @@ snapshots:
       - uglify-js
       - webpack-cli
 
-  '@kumodocs/utils@0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
+  '@kumodocs/utils@0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)':
     dependencies:
       '@11ty/gray-matter': 3.1.1
-      '@kumodocs/fs': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/logger': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
-      '@kumodocs/types': 0.6.8(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/fs': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/logger': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
+      '@kumodocs/types': 0.7.2(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@8.1.1)(svgo@3.3.5)
       github-slugger: 2.0.0
       jiti: 2.7.0
-      js-yaml: 5.6.1
+      js-yaml: 5.6.2
       lodash: 4.18.1
       p-queue: 10.0.0
       resolve-pathname: 3.0.0
       tinyexec: 1.6.0
       tslib: 2.9.1
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
@@ -5847,9 +5847,9 @@ snapshots:
 
   address@2.0.3: {}
 
-  ai@6.0.354(zod@4.6.7):
+  ai@6.0.355(zod@4.6.7):
     dependencies:
-      '@ai-sdk/gateway': 3.0.259(zod@4.6.7)
+      '@ai-sdk/gateway': 3.0.260(zod@4.6.7)
       '@ai-sdk/provider': 3.0.19
       '@ai-sdk/provider-utils': 4.0.69(zod@4.6.7)
       '@opentelemetry/api': 1.10.0
@@ -5904,13 +5904,13 @@ snapshots:
 
   astring@1.9.0: {}
 
-  babel-loader@10.1.1(@babel/core@7.29.21(supports-color@8.1.1))(@rspack/core@2.3.7)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  babel-loader@10.1.1(@babel/core@7.29.21(supports-color@8.1.1))(@rspack/core@2.3.7)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
       '@babel/core': 7.29.21(supports-color@8.1.1)
       find-up: 5.0.0
     optionalDependencies:
       '@rspack/core': 2.3.7
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
 
   babel-plugin-polyfill-corejs2@0.4.17(@babel/core@7.29.21(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
@@ -6061,7 +6061,7 @@ snapshots:
     optionalDependencies:
       typescript: 7.1.2
 
-  css-loader@7.1.5(@rspack/core@2.3.7)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  css-loader@7.1.5(@rspack/core@2.3.7)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
       icss-utils: 5.1.0(postcss@8.5.35)
       postcss: 8.5.35
@@ -6073,7 +6073,7 @@ snapshots:
       semver: 7.8.6
     optionalDependencies:
       '@rspack/core': 2.3.7
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
 
   css-select@5.2.2:
     dependencies:
@@ -6508,7 +6508,7 @@ snapshots:
     dependencies:
       argparse: 2.0.1
 
-  js-yaml@5.6.1:
+  js-yaml@5.6.2:
     dependencies:
       argparse: 3.0.5
 
@@ -7128,22 +7128,22 @@ snapshots:
     dependencies:
       mime-db: 1.33.0
 
-  mini-css-extract-plugin@2.10.2(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  mini-css-extract-plugin@2.10.2(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
-      schema-utils: 4.8.8(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      schema-utils: 4.8.8(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       tapable: 2.3.6
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
 
   minimatch@3.1.5:
     dependencies:
       brace-expansion: 1.1.22
 
-  minimizer-webpack-plugin@5.16.3(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  minimizer-webpack-plugin@5.16.3(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.8(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      schema-utils: 4.8.8(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       terser: 5.51.4
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     optionalDependencies:
       '@swc/html': 1.16.32
       csso: 5.0.5
@@ -7251,7 +7251,7 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  postcss-loader@8.2.2(@rspack/core@2.3.7)(postcss@8.5.35)(typescript@7.1.2)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  postcss-loader@8.2.2(@rspack/core@2.3.7)(postcss@8.5.35)(typescript@7.1.2)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
       cosmiconfig: 9.0.2(typescript@7.1.2)
       jiti: 2.7.0
@@ -7259,7 +7259,7 @@ snapshots:
       semver: 7.8.6
     optionalDependencies:
       '@rspack/core': 2.3.7
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
     transitivePeerDependencies:
       - typescript
 
@@ -7334,11 +7334,11 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  react-loadable-ssr-addon-v5-slorber@1.0.3(@docusaurus/react-loadable@6.0.0(react@19.3.1))(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  react-loadable-ssr-addon-v5-slorber@1.0.3(@docusaurus/react-loadable@6.0.0(react@19.3.1))(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
       '@babel/runtime': 7.29.20
       react-loadable: '@docusaurus/react-loadable@6.0.0(react@19.3.1)'
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
 
   react-router-config@5.1.1(react-router@5.3.4(react@19.3.1))(react@19.3.1):
     dependencies:
@@ -7541,14 +7541,14 @@ snapshots:
     dependencies:
       schema-dts-lib: 1.1.0
 
-  schema-utils@4.8.8(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
+  schema-utils@4.8.8(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.21.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.2.0(ajv@8.21.0)
     optionalDependencies:
-      webpack: 5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
+      webpack: 5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)
 
   search-insights@2.17.3: {}
 
@@ -7801,7 +7801,7 @@ snapshots:
 
   webpack-sources@3.8.1: {}
 
-  webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5):
+  webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -7814,8 +7814,8 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.3(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
-      schema-utils: 4.8.8(webpack@5.114.4(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      minimizer-webpack-plugin: 5.16.3(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5)(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
+      schema-utils: 4.8.8(webpack@5.114.5(@swc/html@1.16.32)(csso@5.0.5)(lightningcss@1.33.0)(postcss@8.5.35)(svgo@3.3.5))
       tapable: 2.3.6
       watchpack: 2.8.1
       webpack-sources: 3.8.1

@@ -15,19 +15,19 @@
     "typecheck": "tsc"
   },
   "dependencies": {
-    "@kumodocs/core": "0.6.8",
-    "@kumodocs/preset-classic": "0.6.8",
+    "@kumodocs/core": "0.7.2",
+    "@kumodocs/preset-classic": "0.7.2",
     "@mdx-js/react": "^3.1.1",
     "clsx": "^2.1.1",
     "prism-react-renderer": "^2.4.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "@kumodocs/plugin-content-docs": "0.6.8"
+    "@kumodocs/plugin-content-docs": "0.7.2"
   },
   "devDependencies": {
-    "@kumodocs/module-type-aliases": "0.6.8",
-    "@kumodocs/tsconfig": "0.6.8",
-    "@kumodocs/types": "0.6.8",
+    "@kumodocs/module-type-aliases": "0.7.2",
+    "@kumodocs/tsconfig": "0.7.2",
+    "@kumodocs/types": "0.7.2",
     "@types/node": "^26.6.1",
     "@types/react": "^19.3.3",
     "typescript": "~7.1.2"
