@@ -5,7 +5,7 @@ import type * as Preset from '@kumodocs/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Docs',
+  title: 'DOCS',
   tagline: 'Dinosaurs are cool',
   favicon: 'brand/favicon/favicon.ico',
 
@@ -66,19 +66,14 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/kumodocs-social-card.jpg',
     navbar: {
-      title: 'Docs',
+      title: 'DOCS',
       logo: {
-        alt: 'Kumodocs',
+        alt: 'docs',
         src: 'brand/logo/full-color.svg',
         srcDark: 'brand/logo/full-color-white.svg',
       },
       items: [
-        {to: '/blog', label: 'Blog', position: 'right'},
-        {
-          href: 'https://github.com/kumo-docs/kumodocs',
-          label: 'GitHub',
-          position: 'right',
-        },
+        {to: '/blog', label: 'Blog', position: 'right'}
       ],
     },
     footer: {
@@ -115,7 +110,7 @@ const config: Config = {
           items: [
             {
               label: 'Blog',
-              to: '/blog',
+              href: 'blog.kumose.cc',
             },
             {
               label: 'GitHub',

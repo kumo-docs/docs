@@ -1,7 +1,0 @@
-{
-  "name": "Agent",
-  "baseUrl": "/agent",
-  "label": "Agent",
-  "order": 4,
-  "autoInclude": true
-}

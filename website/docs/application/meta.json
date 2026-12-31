@@ -2,7 +2,7 @@
   "name": "Application",
   "baseUrl": "/application",
   "label": "Application",
-  "order": 3,
+  "order": 2,
   "autoInclude": true,
   "raw": {
     "files": {
